@@ -1,0 +1,11 @@
+swiftvault-backend/target/
+swiftvault-backend/.env
+swiftvault-frontend/node_modules/
+swiftvault-frontend/dist/
+swiftvault-frontend/.env
+.idea/
+*.iml
+*.class
+.DS_Store
+Thumbs.db
+*.log
